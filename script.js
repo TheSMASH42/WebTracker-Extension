@@ -31,7 +31,7 @@ tabEl.addEventListener("click", function () {
 
 
 
-    console.log(tabs[0].url)
+    
 })
 
 saveEl.addEventListener("click", function () {
