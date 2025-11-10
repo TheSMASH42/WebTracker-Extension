@@ -3,7 +3,9 @@
     "version": "1.0",
     "name": "Web Tracker",
     "action": {
-        "default_popup": "index.html",
-        "default_icon": "Chicken burger.jpg"
-    }
+        "default_popup": "index.html"
+    },
+     "permissions": [
+        "tabs"
+    ]
 }
